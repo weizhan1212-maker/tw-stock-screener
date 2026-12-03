@@ -1,0 +1,82 @@
+2026-12-03 10:43:49,110 INFO 2026-12-03 → {'twse_quotes': 'ok', 'tpex_quotes': 'ok', 'twse_insti': 'ok', 'tpex_insti': 'ok', 'twse_margin': 'pending', 'tpex_margin': 'pending', 'twse_valuation': 'ok', 'tpex_valuation': 'ok', 'twse_qfii': 'pending'}
+2026-12-03 10:44:58,589 INFO ## 每日任務 2026-12-03
+
+| 日期 | 狀態 |
+|---|---|
+| 2026-11-23 | 完成 |
+| 2026-11-24 | 完成 |
+| 2026-11-25 | 完成 |
+| 2026-11-26 | 完成 |
+| 2026-11-27 | 完成 |
+| 2026-11-30 | 完成 |
+| 2026-12-01 | 完成 |
+| 2026-12-02 | 完成 |
+| 2026-12-03 | {'twse_quotes': 'ok', 'tpex_quotes': 'ok', 'twse_insti': 'ok', 'tpex_insti': 'ok', 'twse_margin': 'pending', 'tpex_margin': 'pending', 'twse_valuation': 'ok', 'tpex_valuation': 'ok', 'twse_qfii': 'pending'} |
+
+寫入筆數：prices=2358, index=1, indices=56, insti=2193, valuation=1984, exright_twse=10, exright_tpex=7, holders=3362, revenue=1988, income_periods=1946, qfii_tpex=898, securities=2432, company=1992, delisting=709, etf_info=283, etf_nav=361, etf_top10=202610 已有, events=134, extras_business_light=514, extras_pcr=9, extras_fut_large=9, extras_fut_insti=9, extras_fx=9, extras_taiex_ohlc=3, extras_dca_rank=40, extras_tpex_insti=1, extras_tpex_daytrade=2, extras_tpex_sbl=936, extras_tpex_block=2, extras_futures=12, extras_tpex_index=3, extras_twse_extra_days=0
+2026-12-03 10:44:58,590 INFO 下載量（daily）：1.1 MB／6 次，本機快取命中 35 次；master/_state 1.1 MB
+2026-12-03 10:44:58,590 INFO ## Supabase 下載量
+
+下載量（daily）：1.1 MB／6 次，本機快取命中 35 次；master/_state 1.1 MB
+2026-12-03 10:45:02,450 INFO R2 本月用量：A 9,989／1,000,000（1.0%）、B 4,846／10,000,000（0.0%）、bytes 475,561,056／10,737,418,240（4.4%）
+2026-12-03 10:45:02,450 INFO ## R2 用量
+
+R2 本月用量：A 9,989／1,000,000（1.0%）、B 4,846／10,000,000（0.0%）、bytes 475,561,056／10,737,418,240（4.4%）
+
+到 80% 會自動停止，避免產生費用。
+/home/runner/work/tw-stock-screener/tw-stock-screener/pipeline/snapshot.py:542: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["hs_profit"] = avg([pct("roe"), pct("roa"), pct("gross_margin", mask=nonfin), pct("op_margin", mask=nonfin)], 2)
+/home/runner/work/tw-stock-screener/tw-stock-screener/pipeline/snapshot.py:543: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["hs_liquid"] = avg([pct("current_ratio", mask=nonfin), fcf_pos.where(nonfin & stock)], 1)
+/home/runner/work/tw-stock-screener/tw-stock-screener/pipeline/snapshot.py:544: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["hs_struct"] = avg([pct("debt_ratio", higher=False, mask=nonfin)], 1)
+/home/runner/work/tw-stock-screener/tw-stock-screener/pipeline/snapshot.py:545: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["hs_eff"] = avg([pct("asset_turnover", mask=nonfin), pct("f_score", mask=nonfin)], 1)
+/home/runner/work/tw-stock-screener/tw-stock-screener/pipeline/snapshot.py:546: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["hs_growth"] = avg([pct("rev_ttm_yoy"), pct("eps_q_yoy"), pct("eps_cagr3")], 2)
+/home/runner/work/tw-stock-screener/tw-stock-screener/pipeline/snapshot.py:549: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["health_score"] = parts.mean(axis=1).where(parts.notna().sum(axis=1) >= need).where(stock)
+/home/runner/work/tw-stock-screener/tw-stock-screener/pipeline/snapshot.py:377: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base = base.reset_index().rename(columns={"index": "code"})
+2026-12-03 10:45:39,742 INFO 快照：2375 檔、148 欄，壓縮後 831 KB
+2026-12-03 10:45:39,747 INFO ## 篩選快照
+
+資料日 2026-12-03，2375 檔，148 欄
+2026-12-03 10:45:39,748 INFO 下載量（snapshot）：1.2 MB／4 次，本機快取命中 102 次；master/_state 1.2 MB
+2026-12-03 10:45:39,748 INFO ## Supabase 下載量
+
+下載量（snapshot）：1.2 MB／4 次，本機快取命中 102 次；master/_state 1.2 MB
+2026-12-03 10:45:40,319 INFO R2 本月用量：A 10,007／1,000,000（1.0%）、B 4,955／10,000,000（0.0%）、bytes 475,561,056／10,737,418,240（4.4%）
+2026-12-03 10:45:40,319 INFO ## R2 用量
+
+R2 本月用量：A 10,007／1,000,000（1.0%）、B 4,955／10,000,000（0.0%）、bytes 475,561,056／10,737,418,240（4.4%）
+
+到 80% 會自動停止，避免產生費用。
+2026-12-03 10:46:23,325 INFO ## 市場總覽
+
+資料日 2026-12-03，指數 10 項，6 KB，指數歷史 216 KB，重大訊息 24 KB
+2026-12-03 10:46:23,325 INFO 下載量（market）：1.1 MB／4 次，本機快取命中 258 次；master/_state 1.1 MB
+2026-12-03 10:46:23,326 INFO ## Supabase 下載量
+
+下載量（market）：1.1 MB／4 次，本機快取命中 258 次；master/_state 1.1 MB
+2026-12-03 10:46:23,894 INFO R2 本月用量：A 10,028／1,000,000（1.0%）、B 5,220／10,000,000（0.1%）、bytes 475,561,056／10,737,418,240（4.4%）
+2026-12-03 10:46:23,894 INFO ## R2 用量
+
+R2 本月用量：A 10,028／1,000,000（1.0%）、B 5,220／10,000,000（0.1%）、bytes 475,561,056／10,737,418,240（4.4%）
+
+到 80% 會自動停止，避免產生費用。
+2026-12-03 10:50:10,341 INFO 個股檔：{'asof': '2026-12-03', 'count': 2361, 'failed': [], 'n_failed': 0, 'avg_kb': 32.9, 'total_mb': 75.8}
+2026-12-03 10:50:10,407 INFO ## 個股檔
+
+2361 檔，平均 32.9 KB，合計 75.8 MB，失敗 0 檔
+2026-12-03 10:50:10,408 INFO 下載量（stocks）：0.5 MB／1 次，本機快取命中 513 次；master/_state 0.5 MB
+2026-12-03 10:50:10,408 INFO ## Supabase 下載量
+
+下載量（stocks）：0.5 MB／1 次，本機快取命中 513 次；master/_state 0.5 MB
+2026-12-03 10:50:10,989 INFO R2 本月用量：A 12,397／1,000,000（1.2%）、B 5,737／10,000,000（0.1%）、bytes 475,561,056／10,737,418,240（4.4%）
+2026-12-03 10:50:10,989 INFO ## R2 用量
+
+R2 本月用量：A 12,397／1,000,000（1.2%）、B 5,737／10,000,000（0.1%）、bytes 475,561,056／10,737,418,240（4.4%）
+
+到 80% 會自動停止，避免產生費用。
+{"asof":"2026-12-03","full":false,"users":0,"notes":0,"telegram":0,"tgFailed":0,"errors":0}
