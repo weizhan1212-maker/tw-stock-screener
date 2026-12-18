@@ -1,0 +1,191 @@
+2026-12-18 15:27:55,038 WARNING 抓取失敗 https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes（第 1 次）：HTTP 525，10 秒後重試
+2026-12-18 15:28:22,249 INFO 2026-12-08 → {'twse_quotes': 'ok', 'tpex_quotes': 'ok', 'twse_insti': 'ok', 'tpex_insti': 'ok', 'twse_margin': 'ok', 'tpex_margin': 'ok', 'twse_valuation': 'ok', 'tpex_valuation': 'ok', 'twse_qfii': 'ok'}
+2026-12-18 15:28:44,059 INFO 2026-12-09 → {'twse_quotes': 'ok', 'tpex_quotes': 'ok', 'twse_insti': 'ok', 'tpex_insti': 'ok', 'twse_margin': 'ok', 'tpex_margin': 'ok', 'twse_valuation': 'ok', 'tpex_valuation': 'ok', 'twse_qfii': 'ok'}
+2026-12-18 15:30:37,782 INFO 2026-12-10 → {'twse_quotes': 'ok', 'tpex_quotes': 'ok', 'twse_insti': 'ok', 'tpex_insti': 'ok', 'twse_margin': 'ok', 'tpex_margin': 'ok', 'twse_valuation': 'ok', 'tpex_valuation': 'ok', 'twse_qfii': 'ok'}
+2026-12-18 15:30:58,869 WARNING 抓取失敗 https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes（第 1 次）：HTTP 525，10 秒後重試
+2026-12-18 15:31:41,119 INFO 2026-12-11 → {'twse_quotes': 'ok', 'tpex_quotes': 'ok', 'twse_insti': 'ok', 'tpex_insti': 'ok', 'twse_margin': 'ok', 'tpex_margin': 'ok', 'twse_valuation': 'ok', 'tpex_valuation': 'ok', 'twse_qfii': 'ok'}
+2026-12-18 15:32:05,091 INFO 2026-12-14 → {'twse_quotes': 'ok', 'tpex_quotes': 'ok', 'twse_insti': 'ok', 'tpex_insti': 'ok', 'twse_margin': 'ok', 'tpex_margin': 'ok', 'twse_valuation': 'ok', 'tpex_valuation': 'ok', 'twse_qfii': 'ok'}
+2026-12-18 15:33:00,988 INFO 2026-12-15 → {'twse_quotes': 'ok', 'tpex_quotes': 'ok', 'twse_insti': 'ok', 'tpex_insti': 'ok', 'twse_margin': 'ok', 'tpex_margin': 'ok', 'twse_valuation': 'ok', 'tpex_valuation': 'ok', 'twse_qfii': 'ok'}
+2026-12-18 15:33:15,987 INFO 2026-12-16 → {'twse_quotes': 'ok', 'tpex_quotes': 'ok', 'twse_insti': 'ok', 'tpex_insti': 'ok', 'twse_margin': 'ok', 'tpex_margin': 'ok', 'twse_valuation': 'ok', 'tpex_valuation': 'ok', 'twse_qfii': 'ok'}
+2026-12-18 15:33:30,988 INFO 2026-12-17 → {'twse_quotes': 'ok', 'tpex_quotes': 'ok', 'twse_insti': 'ok', 'tpex_insti': 'ok', 'twse_margin': 'ok', 'tpex_margin': 'ok', 'twse_valuation': 'ok', 'tpex_valuation': 'ok', 'twse_qfii': 'ok'}
+2026-12-18 15:37:01,938 INFO 2026-12-18 → {'twse_quotes': 'ok', 'tpex_quotes': 'ok', 'twse_insti': 'ok', 'tpex_insti': 'ok', 'twse_margin': 'ok', 'tpex_margin': 'ok', 'twse_valuation': 'ok', 'tpex_valuation': 'ok', 'twse_qfii': 'ok'}
+2026-12-18 15:38:48,627 WARNING 月前十大：2 檔基金對不到代號：兆豐台灣豐收主動式 ETF基金(基金之配息來源可能為收益平準金)、兆豐臺灣藍籌30ETF基金
+2026-12-18 15:42:02,604 WARNING 抓取失敗 https://www.tpex.org.tw/openapi/v1/tpex_3insti_summary（第 1 次）：HTTP 525，10 秒後重試
+2026-12-18 15:42:41,148 INFO ## 每日任務 2026-12-18
+
+| 日期 | 狀態 |
+|---|---|
+| 2026-12-08 | 完成 |
+| 2026-12-09 | 完成 |
+| 2026-12-10 | 完成 |
+| 2026-12-11 | 完成 |
+| 2026-12-14 | 完成 |
+| 2026-12-15 | 完成 |
+| 2026-12-16 | 完成 |
+| 2026-12-17 | 完成 |
+| 2026-12-18 | 完成 |
+
+寫入筆數：prices=21269, index=9, indices=504, insti=19815, margin=20203, margin_total=9, valuation=17854, qfii=12147, exright_twse=63, exright_tpex=48, holders=3373, revenue=1990, income_periods=1949, qfii_tpex=903, securities=2439, company=1996, delisting=709, etf_info=288, etf_nav=366, etf_top10=202611：89 檔 ETF、890 筆（2 檔對不到）, events=255, extras_business_light=514, extras_pcr=9, extras_fut_large=9, extras_fut_insti=9, extras_fx=9, extras_taiex_ohlc=14, extras_dca_rank=40, extras_tpex_insti=1, extras_tpex_daytrade=14, extras_tpex_sbl=940, extras_tpex_block=12, extras_futures=12, extras_tpex_index=14, extras_twse_extra_days=9
+2026-12-18 15:42:41,149 INFO 下載量（daily）：1.1 MB／6 次，本機快取命中 80 次；master/_state 1.1 MB
+2026-12-18 15:42:41,149 INFO ## Supabase 下載量
+
+下載量（daily）：1.1 MB／6 次，本機快取命中 80 次；master/_state 1.1 MB
+2026-12-18 15:42:46,943 INFO R2 本月用量：A 19,967／1,000,000（2.0%）、B 9,676／10,000,000（0.1%）、bytes 477,610,431／10,737,418,240（4.4%）
+2026-12-18 15:42:46,943 INFO ## R2 用量
+
+R2 本月用量：A 19,967／1,000,000（2.0%）、B 9,676／10,000,000（0.1%）、bytes 477,610,431／10,737,418,240（4.4%）
+
+到 80% 會自動停止，避免產生費用。
+2026-12-18 16:03:05,208 INFO ## 季報補抓
+
+完成 48 檔，佇列剩 710 檔
+2026-12-18 16:03:05,213 INFO 下載量（fin-refresh）：0.1 MB／4 次，本機快取命中 8 次；master/_state 0.1 MB
+2026-12-18 16:03:05,213 INFO ## Supabase 下載量
+
+下載量（fin-refresh）：0.1 MB／4 次，本機快取命中 8 次；master/_state 0.1 MB
+2026-12-18 16:03:06,075 INFO R2 本月用量：A 19,974／1,000,000（2.0%）、B 9,691／10,000,000（0.1%）、bytes 477,610,431／10,737,418,240（4.4%）
+2026-12-18 16:03:06,076 INFO ## R2 用量
+
+R2 本月用量：A 19,974／1,000,000（2.0%）、B 9,691／10,000,000（0.1%）、bytes 477,610,431／10,737,418,240（4.4%）
+
+到 80% 會自動停止，避免產生費用。
+/home/runner/work/tw-stock-screener/tw-stock-screener/pipeline/snapshot.py:542: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["hs_profit"] = avg([pct("roe"), pct("roa"), pct("gross_margin", mask=nonfin), pct("op_margin", mask=nonfin)], 2)
+/home/runner/work/tw-stock-screener/tw-stock-screener/pipeline/snapshot.py:543: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["hs_liquid"] = avg([pct("current_ratio", mask=nonfin), fcf_pos.where(nonfin & stock)], 1)
+/home/runner/work/tw-stock-screener/tw-stock-screener/pipeline/snapshot.py:544: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["hs_struct"] = avg([pct("debt_ratio", higher=False, mask=nonfin)], 1)
+/home/runner/work/tw-stock-screener/tw-stock-screener/pipeline/snapshot.py:545: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["hs_eff"] = avg([pct("asset_turnover", mask=nonfin), pct("f_score", mask=nonfin)], 1)
+/home/runner/work/tw-stock-screener/tw-stock-screener/pipeline/snapshot.py:546: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["hs_growth"] = avg([pct("rev_ttm_yoy"), pct("eps_q_yoy"), pct("eps_cagr3")], 2)
+/home/runner/work/tw-stock-screener/tw-stock-screener/pipeline/snapshot.py:549: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["health_score"] = parts.mean(axis=1).where(parts.notna().sum(axis=1) >= need).where(stock)
+/home/runner/work/tw-stock-screener/tw-stock-screener/pipeline/snapshot.py:377: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base = base.reset_index().rename(columns={"index": "code"})
+2026-12-18 16:04:02,021 INFO 快照：2388 檔、148 欄，壓縮後 834 KB
+2026-12-18 16:04:02,027 INFO ## 篩選快照
+
+資料日 2026-12-18，2388 檔，148 欄
+2026-12-18 16:04:02,027 INFO 下載量（snapshot）：1.2 MB／4 次，本機快取命中 91 次；master/_state 1.2 MB
+2026-12-18 16:04:02,027 INFO ## Supabase 下載量
+
+下載量（snapshot）：1.2 MB／4 次，本機快取命中 91 次；master/_state 1.2 MB
+2026-12-18 16:04:02,909 INFO R2 本月用量：A 19,992／1,000,000（2.0%）、B 9,789／10,000,000（0.1%）、bytes 477,610,431／10,737,418,240（4.4%）
+2026-12-18 16:04:02,909 INFO ## R2 用量
+
+R2 本月用量：A 19,992／1,000,000（2.0%）、B 9,789／10,000,000（0.1%）、bytes 477,610,431／10,737,418,240（4.4%）
+
+到 80% 會自動停止，避免產生費用。
+2026-12-18 16:05:05,835 INFO ## 市場總覽
+
+資料日 2026-12-18，指數 10 項，6 KB，指數歷史 216 KB，重大訊息 9 KB
+2026-12-18 16:05:05,835 INFO 下載量（market）：1.1 MB／4 次，本機快取命中 247 次；master/_state 1.1 MB
+2026-12-18 16:05:05,835 INFO ## Supabase 下載量
+
+下載量（market）：1.1 MB／4 次，本機快取命中 247 次；master/_state 1.1 MB
+2026-12-18 16:05:06,760 INFO R2 本月用量：A 20,013／1,000,000（2.0%）、B 10,043／10,000,000（0.1%）、bytes 477,610,431／10,737,418,240（4.4%）
+2026-12-18 16:05:06,761 INFO ## R2 用量
+
+R2 本月用量：A 20,013／1,000,000（2.0%）、B 10,043／10,000,000（0.1%）、bytes 477,610,431／10,737,418,240（4.4%）
+
+到 80% 會自動停止，避免產生費用。
+2026-12-18 16:11:07,648 INFO 個股檔：{'asof': '2026-12-18', 'count': 2373, 'failed': [], 'n_failed': 0, 'avg_kb': 32.8, 'total_mb': 76.1}
+2026-12-18 16:11:07,717 INFO ## 個股檔
+
+2373 檔，平均 32.8 KB，合計 76.1 MB，失敗 0 檔
+2026-12-18 16:11:07,717 INFO 下載量（stocks）：0.5 MB／1 次，本機快取命中 510 次；master/_state 0.5 MB
+2026-12-18 16:11:07,717 INFO ## Supabase 下載量
+
+下載量（stocks）：0.5 MB／1 次，本機快取命中 510 次；master/_state 0.5 MB
+2026-12-18 16:11:08,629 INFO R2 本月用量：A 22,394／1,000,000（2.2%）、B 10,557／10,000,000（0.1%）、bytes 477,610,431／10,737,418,240（4.4%）
+2026-12-18 16:11:08,629 INFO ## R2 用量
+
+R2 本月用量：A 22,394／1,000,000（2.2%）、B 10,557／10,000,000（0.1%）、bytes 477,610,431／10,737,418,240（4.4%）
+
+到 80% 會自動停止，避免產生費用。
+{"asof":"2026-12-18","full":true,"users":0,"notes":0,"telegram":0,"tgFailed":0,"errors":0}
+2026-12-18 16:12:43,378 INFO ## 回測資料
+
+本次新增 0 個月、失敗 []，可回測 112/112 個月，價格檔 {2026: 1566} KB，1.5 分鐘
+2026-12-18 16:12:43,378 INFO 下載量（backtest-data）：0.0 MB／1 次，本機快取命中 378 次；master/_state 0.0 MB
+2026-12-18 16:12:43,378 INFO ## Supabase 下載量
+
+下載量（backtest-data）：0.0 MB／1 次，本機快取命中 378 次；master/_state 0.0 MB
+2026-12-18 16:12:44,283 INFO R2 本月用量：A 22,401／1,000,000（2.2%）、B 10,939／10,000,000（0.1%）、bytes 477,610,431／10,737,418,240（4.4%）
+2026-12-18 16:12:44,283 INFO ## R2 用量
+
+R2 本月用量：A 22,401／1,000,000（2.2%）、B 10,939／10,000,000（0.1%）、bytes 477,610,431／10,737,418,240（4.4%）
+
+到 80% 會自動停止，避免產生費用。
+2026-12-18 16:13:24,234 INFO ## 資料檢查報告
+
+### 日資料
+
+| 資料集 | 月份數 | 近 3 個月筆數 | 近 3 個月日期範圍 | 近 20 日每日檔數（最少/中位/最多） | 缺值比例 |
+|---|---|---|---|---|---|
+| prices | 126 | 147,788 | 2026-09-15 ~ 2026-12-18 | 2353/2359/2370 | close=1.2%, volume=0.0% |
+| insti | 126 | 139,473 | 2026-09-15 ~ 2026-12-18 | 2178/2217/2247 | foreign=0.0%, trust=0.0%, dealer=0.0% |
+| margin | 126 | 140,111 | 2026-09-15 ~ 2026-12-18 | 2230/2236/2248 | margin_balance=0.0%, short_balance=0.0% |
+| valuation | 126 | 124,556 | 2026-09-15 ~ 2026-12-18 | 1981/1983/1990 | pe=21.8%, pb=0.0%, dividend_yield=0.0% |
+| qfii | 126 | 123,694 | 2026-09-15 ~ 2026-12-18 | 1346/2239/2256 | foreign_ratio=0.0% |
+| exright | 142 | 485 | 2026-09-15 ~ 2026-12-18 | 1/3/57 | prev_close=0.0%, ref_price=0.0% |
+| index | 126 | 63 | 2026-09-15 ~ 2026-12-18 | 1/1/1 | taiex=0.0%, taiex_tr=0.0% |
+| holders | 3 | 33,455 | 2026-10-02 ~ 2026-12-11 | 3323/3342/3373 |  |
+| taiex_ohlc | 51 | 64 | 2026-09-15 ~ 2026-12-18 | 1/1/1 |  |
+| indices | 126 | 3,592 | 2026-09-15 ~ 2026-12-18 | 1/57/57 |  |
+| margin_total | 93 | 63 | 2026-09-15 ~ 2026-12-18 | 1/1/1 |  |
+| market_insti | 7 | 106 | 2026-09-15 ~ 2026-12-18 | 1/2/2 |  |
+| daytrade | 7 | 77,995 | 2026-09-15 ~ 2026-12-18 | 1239/1249/1257 |  |
+| daytrade_total | 7 | 117 | 2026-09-15 ~ 2026-12-18 | 1/2/2 |  |
+| sbl | 7 | 123,263 | 2026-09-15 ~ 2026-12-18 | 1315/2244/2258 |  |
+| block | 7 | 1,324 | 2026-09-15 ~ 2026-12-18 | 9/17/44 |  |
+| futures | 53 | 120 | 2026-09-15 ~ 2026-12-18 | 2/2/2 |  |
+| pcr | 4 | 63 | 2026-09-15 ~ 2026-12-18 | 1/1/1 |  |
+| fut_large | 3 | 50 | 2026-10-06 ~ 2026-12-18 | 1/1/1 |  |
+| fut_insti | 3 | 50 | 2026-10-06 ~ 2026-12-18 | 1/1/1 |  |
+| fx | 4 | 63 | 2026-09-15 ~ 2026-12-18 | 1/1/1 |  |
+| etf_nav | 3 | 14,474 | 2026-10-06 ~ 2026-12-18 | 356/361/370 |  |
+
+### 其他表
+
+| 表 | 筆數 | 檔數 |
+|---|---|---|
+| income | 1,252,717 | 2065 |
+| balance | 3,192,958 | 2087 |
+| cashflow | 1,851,546 | 2066 |
+| revenue | 233,661 | 1891 |
+| revenue_latest | 7,935 | 1992 |
+| dividend | 16,399 | 1902 |
+| securities | 2,439 | 2439 |
+| company | 1,996 | 1996 |
+| etf_info | 288 | 288 |
+| etf_top10 | 3,500 |  |
+| events | 8,779 | 1894 |
+| delisting | 709 | 709 |
+| income_periods | 3,890 | 1949 |
+
+### 回補進度
+
+- 日資料：完成 2531 個交易日、休市 183 天、未完成 0 天、有缺漏端點 0 天
+- FinMind：完成 1997 檔（全部完成：True）
+- 季報補抓佇列：710 檔
+
+### 抽樣：台積電最近 3 天
+
+```
+      date code market name   open   high    low  close     volume        value   trades  shares_issued  ref_next
+2026-12-16 2330   TWSE  台積電 1980.0 2025.0 1960.0 2020.0 41136712.0 8.216026e+10 237600.0            NaN       NaN
+2026-12-17 2330   TWSE  台積電 2080.0 2105.0 2060.0 2090.0 34041689.0 7.100941e+10  81090.0            NaN       NaN
+2026-12-18 2330   TWSE  台積電 2155.0 2165.0 2105.0 2125.0 54350348.0 1.156849e+11  79314.0            NaN       NaN
+```
+2026-12-18 16:13:24,236 INFO 下載量（report）：0.7 MB／3 次，本機快取命中 101 次；master/_state 0.7 MB
+2026-12-18 16:13:24,236 INFO ## Supabase 下載量
+
+下載量（report）：0.7 MB／3 次，本機快取命中 101 次；master/_state 0.7 MB
+2026-12-18 16:13:25,227 INFO R2 本月用量：A 22,447／1,000,000（2.2%）、B 11,046／10,000,000（0.1%）、bytes 477,610,431／10,737,418,240（4.4%）
+2026-12-18 16:13:25,227 INFO ## R2 用量
+
+R2 本月用量：A 22,447／1,000,000（2.2%）、B 11,046／10,000,000（0.1%）、bytes 477,610,431／10,737,418,240（4.4%）
+
+到 80% 會自動停止，避免產生費用。
