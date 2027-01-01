@@ -1,0 +1,107 @@
+2027-01-01 10:43:34,287 INFO 2027-01-01 → holiday
+2027-01-01 10:45:44,902 WARNING 期交所 pcr 下載檔失敗，改用 OpenAPI：https://www.taifex.com.tw/cht/3/pcRatioDown: HTTP 403
+2027-01-01 10:45:45,160 WARNING 抓取失敗 https://openapi.taifex.com.tw/v1/PutCallRatio（第 1 次）：HTTP 403，10 秒後重試
+2027-01-01 10:45:55,168 WARNING 抓取失敗 https://openapi.taifex.com.tw/v1/PutCallRatio（第 2 次）：HTTP 403，30 秒後重試
+2027-01-01 10:46:25,177 WARNING 抓取失敗 https://openapi.taifex.com.tw/v1/PutCallRatio（第 3 次）：HTTP 403，60 秒後重試
+2027-01-01 10:47:25,185 WARNING pcr 失敗：https://openapi.taifex.com.tw/v1/PutCallRatio None: HTTP 403
+2027-01-01 10:49:05,217 WARNING 期交所 fut_large 下載檔失敗，改用 OpenAPI：https://www.taifex.com.tw/cht/3/largeTraderFutDown: HTTP 403
+2027-01-01 10:49:05,224 WARNING 抓取失敗 https://openapi.taifex.com.tw/v1/OpenInterestOfLargeTradersFutures（第 1 次）：HTTP 403，10 秒後重試
+2027-01-01 10:49:15,234 WARNING 抓取失敗 https://openapi.taifex.com.tw/v1/OpenInterestOfLargeTradersFutures（第 2 次）：HTTP 403，30 秒後重試
+2027-01-01 10:49:45,241 WARNING 抓取失敗 https://openapi.taifex.com.tw/v1/OpenInterestOfLargeTradersFutures（第 3 次）：HTTP 403，60 秒後重試
+2027-01-01 10:50:45,250 WARNING fut_large 失敗：https://openapi.taifex.com.tw/v1/OpenInterestOfLargeTradersFutures None: HTTP 403
+2027-01-01 10:52:25,281 WARNING 期交所 fut_insti 下載檔失敗，改用 OpenAPI：https://www.taifex.com.tw/cht/3/futContractsDateDown: HTTP 403
+2027-01-01 10:52:25,291 WARNING 抓取失敗 https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate（第 1 次）：HTTP 403，10 秒後重試
+2027-01-01 10:52:35,300 WARNING 抓取失敗 https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate（第 2 次）：HTTP 403，30 秒後重試
+2027-01-01 10:53:05,310 WARNING 抓取失敗 https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate（第 3 次）：HTTP 403，60 秒後重試
+2027-01-01 10:54:05,319 WARNING fut_insti 失敗：https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate None: HTTP 403
+2027-01-01 10:55:45,353 WARNING 期交所 fx 下載檔失敗，改用 OpenAPI：https://www.taifex.com.tw/cht/3/dailyFXRateDown: HTTP 403
+2027-01-01 10:55:45,361 WARNING 抓取失敗 https://openapi.taifex.com.tw/v1/DailyForeignExchangeRates（第 1 次）：HTTP 403，10 秒後重試
+2027-01-01 10:55:55,368 WARNING 抓取失敗 https://openapi.taifex.com.tw/v1/DailyForeignExchangeRates（第 2 次）：HTTP 403，30 秒後重試
+2027-01-01 10:56:25,378 WARNING 抓取失敗 https://openapi.taifex.com.tw/v1/DailyForeignExchangeRates（第 3 次）：HTTP 403，60 秒後重試
+2027-01-01 10:57:25,388 WARNING fx 失敗：https://openapi.taifex.com.tw/v1/DailyForeignExchangeRates None: HTTP 403
+2027-01-01 10:59:21,001 WARNING 期交所下載檔失敗，改用 OpenAPI：https://www.taifex.com.tw/cht/3/futDataDown: HTTP 403
+2027-01-01 10:59:21,009 WARNING 抓取失敗 https://openapi.taifex.com.tw/v1/DailyMarketReportFut（第 1 次）：HTTP 403，10 秒後重試
+2027-01-01 10:59:31,016 WARNING 抓取失敗 https://openapi.taifex.com.tw/v1/DailyMarketReportFut（第 2 次）：HTTP 403，30 秒後重試
+2027-01-01 11:00:01,023 WARNING 抓取失敗 https://openapi.taifex.com.tw/v1/DailyMarketReportFut（第 3 次）：HTTP 403，60 秒後重試
+2027-01-01 11:01:01,032 WARNING futures 失敗：https://openapi.taifex.com.tw/v1/DailyMarketReportFut None: HTTP 403
+2027-01-01 11:01:01,427 INFO ## 每日任務 2027-01-01
+
+| 日期 | 狀態 |
+|---|---|
+| 2026-12-22 | 完成 |
+| 2026-12-23 | 完成 |
+| 2026-12-24 | 完成 |
+| 2026-12-25 | 休市 |
+| 2026-12-28 | 完成 |
+| 2026-12-29 | 完成 |
+| 2026-12-30 | 完成 |
+| 2026-12-31 | 完成 |
+| 2027-01-01 | 休市 |
+
+寫入筆數：holders=3377, revenue=1990, income_periods=1955, qfii_tpex=906, securities=2440, company=2001, delisting=1032, etf_info=290, etf_nav=376, etf_top10=202611 已有, events=217, extras_business_light=515, extras_pcr=失敗：https://openapi.taifex.com.tw/v1/PutCallRatio None: HTTP , extras_fut_large=失敗：https://openapi.taifex.com.tw/v1/OpenInterestOfLargeTrade, extras_fut_insti=失敗：https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitu, extras_fx=失敗：https://openapi.taifex.com.tw/v1/DailyForeignExchangeRate, extras_taiex_ohlc=0, extras_dca_rank=40, extras_tpex_insti=1, extras_tpex_daytrade=22, extras_tpex_sbl=942, extras_tpex_block=0, extras_futures=失敗：https://openapi.taifex.com.tw/v1/DailyMarketReportFut Non, extras_tpex_index=0, extras_twse_extra_days=0
+2027-01-01 11:01:01,427 INFO 下載量（daily）：1.1 MB／5 次，本機快取命中 11 次；master/_state 1.1 MB
+2027-01-01 11:01:01,427 INFO ## Supabase 下載量
+
+下載量（daily）：1.1 MB／5 次，本機快取命中 11 次；master/_state 1.1 MB
+2027-01-01 11:01:06,507 INFO R2 本月用量：A 21／1,000,000（0.0%）、B 20／10,000,000（0.0%）、bytes 480,911,389／10,737,418,240（4.5%）
+2027-01-01 11:01:06,507 INFO ## R2 用量
+
+R2 本月用量：A 21／1,000,000（0.0%）、B 20／10,000,000（0.0%）、bytes 480,911,389／10,737,418,240（4.5%）
+
+到 80% 會自動停止，避免產生費用。
+/home/runner/work/tw-stock-screener/tw-stock-screener/pipeline/snapshot.py:542: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["hs_profit"] = avg([pct("roe"), pct("roa"), pct("gross_margin", mask=nonfin), pct("op_margin", mask=nonfin)], 2)
+/home/runner/work/tw-stock-screener/tw-stock-screener/pipeline/snapshot.py:543: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["hs_liquid"] = avg([pct("current_ratio", mask=nonfin), fcf_pos.where(nonfin & stock)], 1)
+/home/runner/work/tw-stock-screener/tw-stock-screener/pipeline/snapshot.py:544: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["hs_struct"] = avg([pct("debt_ratio", higher=False, mask=nonfin)], 1)
+/home/runner/work/tw-stock-screener/tw-stock-screener/pipeline/snapshot.py:545: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["hs_eff"] = avg([pct("asset_turnover", mask=nonfin), pct("f_score", mask=nonfin)], 1)
+/home/runner/work/tw-stock-screener/tw-stock-screener/pipeline/snapshot.py:546: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["hs_growth"] = avg([pct("rev_ttm_yoy"), pct("eps_q_yoy"), pct("eps_cagr3")], 2)
+/home/runner/work/tw-stock-screener/tw-stock-screener/pipeline/snapshot.py:549: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["health_score"] = parts.mean(axis=1).where(parts.notna().sum(axis=1) >= need).where(stock)
+/home/runner/work/tw-stock-screener/tw-stock-screener/pipeline/snapshot.py:377: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base = base.reset_index().rename(columns={"index": "code"})
+2027-01-01 11:02:00,060 INFO 快照：2393 檔、148 欄，壓縮後 828 KB
+2027-01-01 11:02:00,068 INFO ## 篩選快照
+
+資料日 2026-12-31，2393 檔，148 欄
+2027-01-01 11:02:00,069 INFO 下載量（snapshot）：1.2 MB／4 次，本機快取命中 88 次；master/_state 1.2 MB
+2027-01-01 11:02:00,069 INFO ## Supabase 下載量
+
+下載量（snapshot）：1.2 MB／4 次，本機快取命中 88 次；master/_state 1.2 MB
+2027-01-01 11:02:00,931 INFO R2 本月用量：A 39／1,000,000（0.0%）、B 115／10,000,000（0.0%）、bytes 480,911,389／10,737,418,240（4.5%）
+2027-01-01 11:02:00,931 INFO ## R2 用量
+
+R2 本月用量：A 39／1,000,000（0.0%）、B 115／10,000,000（0.0%）、bytes 480,911,389／10,737,418,240（4.5%）
+
+到 80% 會自動停止，避免產生費用。
+2027-01-01 11:03:04,087 INFO ## 市場總覽
+
+資料日 2026-12-31，指數 10 項，6 KB，指數歷史 216 KB，重大訊息 35 KB
+2027-01-01 11:03:04,087 INFO 下載量（market）：1.1 MB／4 次，本機快取命中 245 次；master/_state 1.1 MB
+2027-01-01 11:03:04,087 INFO ## Supabase 下載量
+
+下載量（market）：1.1 MB／4 次，本機快取命中 245 次；master/_state 1.1 MB
+2027-01-01 11:03:05,028 INFO R2 本月用量：A 60／1,000,000（0.0%）、B 367／10,000,000（0.0%）、bytes 480,911,389／10,737,418,240（4.5%）
+2027-01-01 11:03:05,028 INFO ## R2 用量
+
+R2 本月用量：A 60／1,000,000（0.0%）、B 367／10,000,000（0.0%）、bytes 480,911,389／10,737,418,240（4.5%）
+
+到 80% 會自動停止，避免產生費用。
+2027-01-01 11:09:14,104 INFO 個股檔：{'asof': '2026-12-31', 'count': 2378, 'failed': [], 'n_failed': 0, 'avg_kb': 33.1, 'total_mb': 76.8}
+2027-01-01 11:09:14,183 INFO ## 個股檔
+
+2378 檔，平均 33.1 KB，合計 76.8 MB，失敗 0 檔
+2027-01-01 11:09:14,183 INFO 下載量（stocks）：0.5 MB／1 次，本機快取命中 509 次；master/_state 0.5 MB
+2027-01-01 11:09:14,183 INFO ## Supabase 下載量
+
+下載量（stocks）：0.5 MB／1 次，本機快取命中 509 次；master/_state 0.5 MB
+2027-01-01 11:09:15,087 INFO R2 本月用量：A 2,446／1,000,000（0.2%）、B 880／10,000,000（0.0%）、bytes 480,911,389／10,737,418,240（4.5%）
+2027-01-01 11:09:15,087 INFO ## R2 用量
+
+R2 本月用量：A 2,446／1,000,000（0.2%）、B 880／10,000,000（0.0%）、bytes 480,911,389／10,737,418,240（4.5%）
+
+到 80% 會自動停止，避免產生費用。
+{"asof":"2026-12-31","full":true,"users":0,"notes":0,"telegram":0,"tgFailed":0,"errors":0}
